@@ -1,4 +1,4 @@
-# Task Manager Assessment
+# Task Management System
 
 A task management application built with Laravel, React, and MySQL.
 
